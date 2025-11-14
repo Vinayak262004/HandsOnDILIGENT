@@ -1,0 +1,36 @@
+product_id,name,description,price,category_id,stock_quantity,sku,brand,rating,created_at
+1,Wireless Bluetooth Headphones,High-quality over-ear headphones with noise cancellation and 30-hour battery life,89.99,1,150,WH-1000XM4,Sony,4.5,2023-01-15
+2,Smart Fitness Watch,Water-resistant fitness tracker with heart rate monitor and GPS,199.99,2,75,FIT-PRO-2024,FitTech,4.3,2023-02-10
+3,Organic Cotton T-Shirt,100% organic cotton t-shirt available in multiple colors,24.99,3,300,TSH-ORG-001,EcoWear,4.2,2023-01-20
+4,Stainless Steel Water Bottle,Insulated 32oz water bottle keeps drinks cold for 24 hours,34.99,4,200,BTL-INS-32,HydratePro,4.6,2023-03-05
+5,Wireless Phone Charger,Fast charging pad compatible with all Qi-enabled devices,29.99,1,180,CHG-WL-QI,ChargeMax,4.4,2023-02-15
+6,Running Shoes,Lightweight running shoes with cushioned sole and breathable mesh,79.99,5,120,SHO-RUN-001,RunFast,4.5,2023-01-25
+7,Leather Laptop Bag,Professional 15-inch laptop bag with multiple compartments,129.99,6,90,BAG-LAP-15,WorkPro,4.3,2023-03-10
+8,LED Desk Lamp,Adjustable LED desk lamp with 5 brightness levels and USB port,49.99,7,250,LMP-LED-DSK,BrightHome,4.4,2023-02-20
+9,Yoga Mat,Non-slip yoga mat with carrying strap and alignment lines,39.99,2,175,MAT-YOG-001,FlexFit,4.5,2023-01-30
+10,Bluetooth Speaker,Portable waterproof speaker with 360-degree sound,69.99,1,140,SPK-BT-360,AudioWave,4.6,2023-03-15
+11,Denim Jeans,Classic fit jeans with stretch fabric for comfort,59.99,3,200,JNS-DNM-001,DenimCo,4.3,2023-02-25
+12,Kitchen Knife Set,Professional 8-piece knife set with wooden block,89.99,8,60,KNV-SET-8,ChefPro,4.7,2023-03-20
+13,Wireless Mouse,Ergonomic wireless mouse with long battery life,24.99,1,300,MSE-WL-ERG,TechMouse,4.4,2023-01-10
+14,Backpack,Water-resistant backpack with laptop compartment and USB charging port,79.99,6,110,BAG-BCK-001,TravelPro,4.5,2023-02-05
+15,Coffee Maker,Programmable coffee maker with thermal carafe,119.99,8,85,CFE-MKR-PRO,BrewMaster,4.6,2023-03-25
+16,Smartphone Case,Protective case with shock absorption and screen protector,19.99,1,400,CSE-PHN-001,ProtectTech,4.2,2023-01-05
+17,Wireless Earbuds,True wireless earbuds with active noise cancellation,129.99,1,160,EBU-WL-NC,SoundMax,4.5,2023-02-28
+18,Exercise Resistance Bands,Set of 5 resistance bands with door anchor and handles,29.99,2,220,BND-RES-5,PowerFlex,4.4,2023-03-12
+19,Ceramic Dinnerware Set,16-piece dinnerware set in modern design,79.99,8,70,DIN-SET-16,HomeStyle,4.5,2023-01-18
+20,Tablet Stand,Adjustable aluminum stand for tablets and phones,24.99,1,280,STD-TAB-ADJ,TechStand,4.3,2023-02-22
+21,Winter Jacket,Insulated winter jacket with waterproof exterior,149.99,3,95,JKT-WIN-001,WarmWear,4.6,2023-03-08
+22,Air Purifier,HEPA air purifier for rooms up to 500 sq ft,199.99,7,55,APR-HEPA-500,CleanAir,4.7,2023-01-12
+23,Gaming Keyboard,Mechanical gaming keyboard with RGB lighting,89.99,1,130,KB-GAM-RGB,GameTech,4.5,2023-02-18
+24,Stainless Steel Cookware Set,10-piece non-stick cookware set,149.99,8,65,CWK-SET-10,ChefPro,4.6,2023-03-22
+25,Portable Power Bank,20000mAh power bank with fast charging,39.99,1,190,PBK-20K,ChargeMax,4.4,2023-01-28
+26,Memory Foam Pillow,Ergonomic memory foam pillow for better sleep,49.99,7,145,PIL-MEM-001,SleepWell,4.5,2023-02-12
+27,Bluetooth Car Mount,Wireless charging car mount with auto-clamping,34.99,1,165,CMT-CAR-BT,DriveTech,4.3,2023-03-18
+28,Stainless Steel Watch,Classic stainless steel watch with leather strap,89.99,2,100,WCH-STL-001,TimeClassic,4.4,2023-01-22
+29,Stand Mixer,5-quart stand mixer with multiple attachments,249.99,8,40,MXR-STD-5,KitchenPro,4.7,2023-02-08
+30,Wireless Security Camera,1080p security camera with night vision and app control,79.99,7,125,CAM-SEC-1080,SecureHome,4.5,2023-03-14
+
+
+
+
+

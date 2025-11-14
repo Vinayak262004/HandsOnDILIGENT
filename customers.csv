@@ -1,0 +1,31 @@
+customer_id,first_name,last_name,email,phone,address,city,state,zip_code,country,registration_date
+1,John,Smith,john.smith@email.com,555-0101,123 Main Street,New York,NY,10001,USA,2023-01-05
+2,Emily,Johnson,emily.johnson@email.com,555-0102,456 Oak Avenue,Los Angeles,CA,90001,USA,2023-01-08
+3,Michael,Williams,michael.williams@email.com,555-0103,789 Pine Road,Chicago,IL,60601,USA,2023-01-10
+4,Sarah,Brown,sarah.brown@email.com,555-0104,321 Elm Street,Houston,TX,77001,USA,2023-01-12
+5,David,Jones,david.jones@email.com,555-0105,654 Maple Drive,Phoenix,AZ,85001,USA,2023-01-15
+6,Jessica,Garcia,jessica.garcia@email.com,555-0106,987 Cedar Lane,Philadelphia,PA,19101,USA,2023-01-18
+7,Christopher,Miller,chris.miller@email.com,555-0107,147 Birch Court,San Antonio,TX,78201,USA,2023-01-20
+8,Amanda,Davis,amanda.davis@email.com,555-0108,258 Spruce Way,San Diego,CA,92101,USA,2023-01-22
+9,Matthew,Rodriguez,matt.rodriguez@email.com,555-0109,369 Willow Street,Dallas,TX,75201,USA,2023-01-25
+10,Ashley,Martinez,ashley.martinez@email.com,555-0110,741 Ash Avenue,San Jose,CA,95101,USA,2023-01-28
+11,James,Wilson,james.wilson@email.com,555-0111,852 Poplar Road,Austin,TX,78701,USA,2023-02-01
+12,Lauren,Anderson,lauren.anderson@email.com,555-0112,963 Hickory Lane,Jacksonville,FL,32201,USA,2023-02-03
+13,Robert,Taylor,robert.taylor@email.com,555-0113,159 Walnut Drive,Fort Worth,TX,76101,USA,2023-02-05
+14,Michelle,Thomas,michelle.thomas@email.com,555-0114,357 Cherry Street,Columbus,OH,43201,USA,2023-02-08
+15,Daniel,Hernandez,daniel.hernandez@email.com,555-0115,468 Sycamore Court,Charlotte,NC,28201,USA,2023-02-10
+16,Lisa,Moore,lisa.moore@email.com,555-0116,579 Magnolia Way,San Francisco,CA,94101,USA,2023-02-12
+17,Kevin,Martin,kevin.martin@email.com,555-0117,680 Dogwood Avenue,Indianapolis,IN,46201,USA,2023-02-15
+18,Nicole,Jackson,nicole.jackson@email.com,555-0118,791 Redwood Road,Seattle,WA,98101,USA,2023-02-18
+19,Brian,Thompson,brian.thompson@email.com,555-0119,802 Cypress Lane,Denver,CO,80201,USA,2023-02-20
+20,Rachel,White,rachel.white@email.com,555-0120,913 Fir Street,Boston,MA,02101,USA,2023-02-22
+21,Steven,Harris,steven.harris@email.com,555-0121,124 Juniper Drive,El Paso,TX,79901,USA,2023-02-25
+22,Kimberly,Sanchez,kimberly.sanchez@email.com,555-0122,235 Hemlock Court,Detroit,MI,48201,USA,2023-02-28
+23,Andrew,Clark,andrew.clark@email.com,555-0123,346 Alder Way,Nashville,TN,37201,USA,2023-03-01
+24,Stephanie,Ramirez,stephanie.ramirez@email.com,555-0124,457 Beech Avenue,Portland,OR,97201,USA,2023-03-03
+25,Ryan,Lewis,ryan.lewis@email.com,555-0125,568 Chestnut Road,Oklahoma City,OK,73101,USA,2023-03-05
+26,Heather,Robinson,heather.robinson@email.com,555-0126,679 Locust Lane,Las Vegas,NV,89101,USA,2023-03-08
+27,Justin,Walker,justin.walker@email.com,555-0127,780 Mulberry Street,Louisville,KY,40201,USA,2023-03-10
+28,Samantha,Young,samantha.young@email.com,555-0128,891 Pecan Drive,Baltimore,MD,21201,USA,2023-03-12
+29,Brandon,King,brandon.king@email.com,555-0129,902 Pineapple Court,Milwaukee,WI,53201,USA,2023-03-15
+30,Melissa,Scott,melissa.scott@email.com,555-0130,103 Orange Way,Albuquerque,NM,87101,USA,2023-03-18

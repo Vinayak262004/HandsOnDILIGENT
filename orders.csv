@@ -1,0 +1,42 @@
+order_id,customer_id,order_date,status,total_amount,shipping_address,shipping_city,shipping_state,shipping_zip,payment_method,shipping_cost
+1,1,2023-01-20,delivered,89.99,123 Main Street,New York,NY,10001,credit_card,5.99
+2,2,2023-01-22,delivered,199.99,456 Oak Avenue,Los Angeles,CA,90001,credit_card,7.99
+3,3,2023-01-25,delivered,114.98,789 Pine Road,Chicago,IL,60601,paypal,5.99
+4,4,2023-01-28,delivered,24.99,321 Elm Street,Houston,TX,77001,credit_card,4.99
+5,5,2023-02-01,delivered,34.99,654 Maple Drive,Phoenix,AZ,85001,credit_card,5.99
+6,6,2023-02-03,delivered,159.98,987 Cedar Lane,Philadelphia,PA,19101,paypal,6.99
+7,7,2023-02-05,delivered,79.99,147 Birch Court,San Antonio,TX,78201,credit_card,5.99
+8,8,2023-02-08,delivered,129.99,258 Spruce Way,San Diego,CA,92101,credit_card,7.99
+9,9,2023-02-10,delivered,49.99,369 Willow Street,Dallas,TX,75201,credit_card,5.99
+10,10,2023-02-12,delivered,109.98,741 Ash Avenue,San Jose,CA,95101,paypal,6.99
+11,11,2023-02-15,delivered,59.99,852 Poplar Road,Austin,TX,78701,credit_card,5.99
+12,12,2023-02-18,delivered,89.99,963 Hickory Lane,Jacksonville,FL,32201,credit_card,6.99
+13,13,2023-02-20,delivered,24.99,159 Walnut Drive,Fort Worth,TX,76101,credit_card,4.99
+14,14,2023-02-22,delivered,79.99,357 Cherry Street,Columbus,OH,43201,credit_card,5.99
+15,15,2023-02-25,delivered,119.99,468 Sycamore Court,Charlotte,NC,28201,credit_card,6.99
+16,16,2023-02-28,delivered,19.99,579 Magnolia Way,San Francisco,CA,94101,credit_card,4.99
+17,17,2023-03-01,delivered,129.99,680 Dogwood Avenue,Indianapolis,IN,46201,credit_card,6.99
+18,18,2023-03-03,delivered,29.99,791 Redwood Road,Seattle,WA,98101,credit_card,5.99
+19,19,2023-03-05,delivered,79.99,802 Cypress Lane,Denver,CO,80201,credit_card,5.99
+20,20,2023-03-08,delivered,24.99,913 Fir Street,Boston,MA,02101,credit_card,4.99
+21,21,2023-03-10,processing,149.99,124 Juniper Drive,El Paso,TX,79901,credit_card,7.99
+22,22,2023-03-12,processing,199.99,235 Hemlock Court,Detroit,MI,48201,credit_card,8.99
+23,23,2023-03-15,shipped,89.99,346 Alder Way,Nashville,TN,37201,paypal,6.99
+24,24,2023-03-18,shipped,149.99,457 Beech Avenue,Portland,OR,97201,credit_card,7.99
+25,25,2023-03-20,processing,39.99,568 Chestnut Road,Oklahoma City,OK,73101,credit_card,5.99
+26,26,2023-03-22,shipped,49.99,679 Locust Lane,Las Vegas,NV,89101,credit_card,5.99
+27,27,2023-03-25,processing,34.99,780 Mulberry Street,Louisville,KY,40201,credit_card,5.99
+28,28,2023-03-28,shipped,89.99,891 Pecan Drive,Baltimore,MD,21201,paypal,6.99
+29,29,2023-03-30,processing,249.99,902 Pineapple Court,Milwaukee,WI,53201,credit_card,9.99
+30,30,2023-04-01,processing,79.99,103 Orange Way,Albuquerque,NM,87101,credit_card,6.99
+31,1,2023-02-10,delivered,29.99,123 Main Street,New York,NY,10001,credit_card,4.99
+32,3,2023-02-15,delivered,69.99,789 Pine Road,Chicago,IL,60601,paypal,5.99
+33,5,2023-02-20,delivered,69.98,654 Maple Drive,Phoenix,AZ,85001,credit_card,5.99
+34,7,2023-02-25,delivered,89.99,147 Birch Court,San Antonio,TX,78201,credit_card,6.99
+35,9,2023-03-01,delivered,129.99,369 Willow Street,Dallas,TX,75201,credit_card,7.99
+36,11,2023-03-05,delivered,79.99,852 Poplar Road,Austin,TX,78701,credit_card,5.99
+37,13,2023-03-10,delivered,199.99,159 Walnut Drive,Fort Worth,TX,76101,credit_card,8.99
+38,15,2023-03-15,delivered,24.99,468 Sycamore Court,Charlotte,NC,28201,credit_card,4.99
+39,17,2023-03-20,shipped,34.99,680 Dogwood Avenue,Indianapolis,IN,46201,credit_card,5.99
+40,19,2023-03-25,processing,49.99,802 Cypress Lane,Denver,CO,80201,credit_card,5.99
+

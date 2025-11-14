@@ -1,0 +1,16 @@
+category_id,category_name,description,parent_category_id
+1,Electronics,Electronic devices and accessories,NULL
+2,Sports & Fitness,Sports equipment and fitness gear,NULL
+3,Clothing,Apparel and fashion items,NULL
+4,Accessories,General accessories and add-ons,NULL
+5,Footwear,All types of shoes and footwear,NULL
+6,Bags & Luggage,Backpacks, bags, and travel luggage,NULL
+7,Home & Living,Home decor and living essentials,NULL
+8,Kitchen & Dining,Kitchen appliances and dining items,NULL
+9,Audio,Audio equipment and headphones,1
+10,Wearables,Fitness trackers and smartwatches,2
+11,Activewear,Workout and athletic clothing,3
+12,Home Electronics,Electronic devices for home use,1
+
+
+
