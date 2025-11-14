@@ -1,6 +1,4 @@
 import sqlite3
-
-# Define table relationships (foreign keys)
 TABLE_RELATIONSHIPS = {
     'orders': {'customer_id': 'customers.customer_id'},
     'order_items': {
@@ -8,7 +6,7 @@ TABLE_RELATIONSHIPS = {
         'product_id': 'products.product_id'
     },
     'products': {'category_id': 'categories.category_id'},
-    'categories': {'parent_category_id': 'categories.category_id'}  # self-referencing
+    'categories': {'parent_category_id': 'categories.category_id'}
 }
 
 def get_tables(cursor):
@@ -22,15 +20,11 @@ def get_columns(cursor, table_name):
     return [row[1] for row in cursor.fetchall()]
 
 def find_join_condition(table1, table2):
-    """Find the JOIN condition between two tables based on foreign keys."""
-    # Check if table1 has a foreign key to table2
     if table1 in TABLE_RELATIONSHIPS:
         for fk_col, ref in TABLE_RELATIONSHIPS[table1].items():
             ref_table, ref_col = ref.split('.')
             if ref_table == table2:
                 return f"{table1}.{fk_col} = {table2}.{ref_col}"
-    
-    # Check if table2 has a foreign key to table1
     if table2 in TABLE_RELATIONSHIPS:
         for fk_col, ref in TABLE_RELATIONSHIPS[table2].items():
             ref_table, ref_col = ref.split('.')
@@ -40,7 +34,6 @@ def find_join_condition(table1, table2):
     return None
 
 def build_join_path(selected_tables):
-    """Build a path of JOINs connecting all selected tables."""
     if len(selected_tables) < 2:
         return []
     
@@ -48,7 +41,6 @@ def build_join_path(selected_tables):
     used_tables = [selected_tables[0]]
     remaining_tables = selected_tables[1:].copy()
     
-    # Try to connect each remaining table to the used tables
     max_iterations = len(selected_tables) * len(selected_tables)
     iterations = 0
     
@@ -56,7 +48,7 @@ def build_join_path(selected_tables):
         iterations += 1
         found = False
         
-        for table in remaining_tables[:]:  # Use slice to avoid modification during iteration
+        for table in remaining_tables[:]:
             for used_table in used_tables:
                 join_condition = find_join_condition(table, used_table)
                 if join_condition:
@@ -69,7 +61,6 @@ def build_join_path(selected_tables):
                 break
         
         if not found and remaining_tables:
-            # Try reverse direction
             for table in remaining_tables[:]:
                 for used_table in used_tables:
                     join_condition = find_join_condition(used_table, table)
@@ -88,7 +79,6 @@ def build_join_path(selected_tables):
     return joins
 
 def select_tables(cursor):
-    """Let user select which tables to join."""
     tables = get_tables(cursor)
     
     print("\n--- Available Tables ---")
@@ -119,12 +109,11 @@ def select_tables(cursor):
             print("Invalid selection. Please try again.")
 
 def select_columns(cursor, selected_tables):
-    """Let user select which columns to display."""
     all_columns = {}
     
     print("\n--- Available Columns ---")
     col_index = 1
-    column_map = {}  # Maps index to (table, column)
+    column_map = {}
     
     for table in selected_tables:
         columns = get_columns(cursor, table)
@@ -161,7 +150,6 @@ def select_columns(cursor, selected_tables):
 
 def build_query(selected_tables, selected_columns):
     """Build the SQL query based on selected tables and columns."""
-    # Create table aliases (use first letter, or first few letters if needed)
     table_aliases = {}
     used_aliases = set()
     for table in selected_tables:
@@ -173,7 +161,6 @@ def build_query(selected_tables, selected_columns):
         table_aliases[table] = alias
         used_aliases.add(alias)
     
-    # Build SELECT clause
     select_parts = []
     for table, col in selected_columns:
         alias = table_aliases[table]
@@ -181,30 +168,25 @@ def build_query(selected_tables, selected_columns):
     
     select_clause = "SELECT " + ", ".join(select_parts)
     
-    # Build FROM and JOIN clauses
     if len(selected_tables) == 1:
         table = selected_tables[0]
         alias = table_aliases[table]
         from_clause = f"FROM {table} {alias}"
         return f"{select_clause}\n{from_clause}"
     
-    # Use first table as base
     base_table = selected_tables[0]
     base_alias = table_aliases[base_table]
     from_clause = f"FROM {base_table} {base_alias}"
-    
-    # Build JOINs
+
     joins = build_join_path(selected_tables)
     join_clauses = []
     
     for join_table, ref_table, condition in joins:
         join_alias = table_aliases[join_table]
         ref_alias = table_aliases[ref_table]
-        # Replace table names with aliases in condition
         condition_with_aliases = condition.replace(f"{join_table}.", f"{join_alias}.").replace(f"{ref_table}.", f"{ref_alias}.")
         join_clauses.append(f"INNER JOIN {join_table} {join_alias} ON {condition_with_aliases}")
     
-    # If we couldn't build all joins automatically, warn user
     if len(joins) < len(selected_tables) - 1:
         print("\nWarning: Could not automatically determine all JOIN conditions.")
         print("The query may not work correctly. Please verify table relationships.")
@@ -213,7 +195,6 @@ def build_query(selected_tables, selected_columns):
     return query
 
 def execute_query(cursor, query, selected_columns):
-    """Execute the query and display results."""
     try:
         cursor.execute(query)
         results = cursor.fetchall()
@@ -222,21 +203,17 @@ def execute_query(cursor, query, selected_columns):
             print("\nNo results found.")
             return
         
-        # Display results
         print("\n" + "=" * 80)
         print("QUERY RESULTS")
         print("=" * 80)
         
-        # Print column headers
         headers = [f"{t}_{c}" for t, c in selected_columns]
         col_widths = [max(len(str(h)), 15) for h in headers]
-        
-        # Print header row
+
         header_row = " | ".join([h.ljust(col_widths[i]) for i, h in enumerate(headers)])
         print(header_row)
         print("-" * len(header_row))
-        
-        # Print data rows
+
         for row in results:
             row_str = " | ".join([str(val).ljust(col_widths[i]) if val is not None else "NULL".ljust(col_widths[i]) 
                                  for i, val in enumerate(row)])
@@ -255,21 +232,20 @@ def execute_query(cursor, query, selected_columns):
         print(query)
 
 def custom_query_builder(cursor):
-    """Main function for building custom queries."""
     print("\n" + "=" * 80)
     print("CUSTOM QUERY BUILDER")
     print("=" * 80)
     
-    # Step 1: Select tables
+
     selected_tables = select_tables(cursor)
     
-    # Step 2: Select columns
+  
     selected_columns = select_columns(cursor, selected_tables)
     
-    # Step 3: Build query
+
     query = build_query(selected_tables, selected_columns)
     
-    # Step 4: Confirm and execute
+  
     print("\n" + "=" * 80)
     print("BUILT QUERY")
     print("=" * 80)
@@ -283,7 +259,6 @@ def custom_query_builder(cursor):
         print("Query cancelled.")
 
 def print_menu():
-    """Print the main menu."""
     print("\n" + "=" * 80)
     print("E-COMMERCE DATABASE QUERY BUILDER")
     print("=" * 80)
@@ -295,7 +270,6 @@ def print_menu():
     print("=" * 80)
 
 def query_total_spending(cursor):
-    """Quick query: Total spending per customer."""
     query = """
     SELECT 
         c.first_name || ' ' || c.last_name AS customer_name,
@@ -330,7 +304,6 @@ def query_total_spending(cursor):
         print(f"Error: {e}")
 
 def query_products_by_category(cursor):
-    """Quick query: Products by category."""
     query = """
     SELECT 
         p.name AS product_name, 
